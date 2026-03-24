@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Admin</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Admin</h2>
+    <a href="/static/create-user.html">Create User</a>
+    <a href="/static/create-admin.html">Create Admin</a>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Main -->
+  <div class="main">
+    <h1>Create Admin User</h1>
+
+    <div class="form-container">
+
+      <div class="field">
+        <input id="admin_email" placeholder="Email">
+        <small class="error" id="error_admin_email"></small>
+      </div>
+
+      <div class="field password-field">
+        <input id="admin_password" type="password" placeholder="Password">
+        <span class="eye" onclick="toggleAdminPassword()">Show</span>
+        <small class="error" id="error_admin_password"></small>
+      </div>
+
+      <div class="field">
+        <select id="admin_role">
+          <option value="">Select Role</option>
+          <option value="SUPERADMIN">SUPERADMIN</option>
+          <option value="ADMIN">ADMIN</option>
+          <option value="MANAGER">MANAGER</option>
+        </select>
+        <small class="error" id="error_admin_role"></small>
+      </div>
+
+      <label><input type="checkbox" id="admin_active" checked> Is Active</label>
+
+      <button onclick="createAdmin()">Create Admin</button>
+
+    </div>
+  </div>
+
+</div>
+<script src="/static/js/auth.js"></script>
+<script>
+  checkAuth("SUPERADMIN"); // restrict access
+</script><!-- create-admin.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Admin</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <div class="sidebar">
+    <h2>Admin</h2>
+    <a href="/static/create-user.html">Create User</a>
+    <a href="/static/create-admin.html">Create Admin</a>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="main">
+    <h1>Create Admin</h1>
+
+    <div class="form-container">
+
+      <div class="field">
+        <input id="admin_email" placeholder="Email">
+        <small id="error_admin_email" class="error"></small>
+      </div>
+
+      <div class="field password-field">
+        <input id="admin_password" type="password" placeholder="Password">
+        <span class="eye" onclick="toggleAdminPassword()">👁</span>
+        <small id="error_admin_password" class="error"></small>
+      </div>
+
+      <div class="field">
+        <select id="admin_role">
+          <option value="">Select Role</option>
+          <option value="ADMIN">ADMIN</option>
+          <option value="MANAGER">MANAGER</option>
+        </select>
+        <small id="error_admin_role" class="error"></small>
+      </div>
+
+      <!-- 🔥 NEW 2FA CHECKBOX -->
+      <div class="field checkbox-group">
+        <label>
+          <input type="checkbox" id="two_factor_enabled">
+          Enable 2FA
+        </label>
+      </div>
+
+      <button onclick="createAdmin()">Create Admin</button>
+
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/auth.js"></script>
+<script src="/static/js/admin.js"></script>
+
+</body>
+</html>
+<script src="/static/js/admin.js"></script>
+
+
+</body>
+</html>

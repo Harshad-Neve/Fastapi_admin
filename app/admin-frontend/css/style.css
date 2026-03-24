@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  width: 350px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.navbar {
+  background: #333;
+  padding: 10px;
+}
+
+.navbar button {
+  background: red;
+  float: right;
+  width: auto;
+}
+
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: #2c3e50;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  margin: 10px 0;
+  text-decoration: none;
+}
+
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.form-container {
+  max-width: 500px;
+}
+
+select, input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+.form-container {
+  width: 400px;
+}
+
+.field {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.eye {
+  position: absolute;
+  right: 10px;
+  top: 20px;
+  left: 370px;
+  cursor: pointer;
+}
+
+.sidebar {
+  width: 200px;
+  background: #2c3e50;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  background: #34495e;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 8px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.checkbox-group {
+  margin: 15px 0;
+  display: flex;
+  gap: 20px;
+}
+
+.checkbox-group label {
+  font-size: 14px;
+}

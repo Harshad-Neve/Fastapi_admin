@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create User</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <div class="sidebar">
+  <h2>Admin</h2>
+
+  <a href="/static/create-user.html">Create User</a>
+  <a href="/static/create-admin.html">Create Admin</a>
+
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+  <!-- Main -->
+  <div class="main">
+    <h1>Create User for LexLegis</h1>
+
+    <div class="form-container">
+
+  <div class="field">
+    <input id="email" placeholder="Email">
+    <small class="error" id="error_email"></small>
+  </div>
+
+  <div class="field password-field">
+    <input id="password" type="password" placeholder="Password">
+    <span class="eye" onclick="togglePassword()">show</span>
+    <small class="error" id="error_password"></small>
+  </div>
+
+  <div class="field">
+    <input id="first_name" placeholder="First Name">
+    <small class="error" id="error_first_name"></small>
+  </div>
+
+  <div class="field">
+    <input id="last_name" placeholder="Last Name">
+  </div>
+
+  <div class="field">
+    <input id="mobile_number" placeholder="Mobile Number">
+  </div>
+
+  <!-- 🔥 ISD DROPDOWN -->
+  <div class="field">
+    <select id="isd_code"></select>
+    <small class="error" id="error_isd_code"></small>
+  </div>
+
+  <div class="field">
+    <input id="display_name" placeholder="Display Name">
+    <small class="error" id="error_display_name"></small>
+  </div>
+
+  <!-- Dropdowns -->
+  <select id="country"></select>
+  <select id="currency"></select>
+  <select id="language"></select>
+  <select id="timezone"></select>
+  <select id="profession"></select>
+  <select id="date_format"></select>
+  <select id="currency_format"></select>
+  <div class="field checkbox-group">
+  <label>
+    <input type="checkbox" id="is_staff">
+    Is Staff
+  </label>
+
+  <label>
+    <input type="checkbox" id="is_active" checked>
+    Is Active
+  </label>
+
+  <label>
+    <input type="checkbox" id="is_email_verified" checked>
+    Email Verified
+  </label>
+</div>
+  <button onclick="createUser()">Create User</button>
+
+</div>
+  </div>
+
+</div>
+<script src="/static/js/auth.js"></script>
+
+<script>
+  checkAuth(); // normal user
+</script>
+<script src="/static/js/create-user.js"></script>
+
+
+</body>
+</html>
